@@ -1,32 +1,32 @@
 [
   {
     "ville": "Ouagadougou",
-    "temperature_cellule": 54.9,
+    "temperature_cellule": 54.8,
     "rendement_absolu_pct": 17.6,
-    "perte_pct": 12.0
+    "perte_pct": 11.9
   },
   {
     "ville": "Bobo-Dioulasso",
-    "temperature_cellule": 51.2,
-    "rendement_absolu_pct": 17.9,
-    "perte_pct": 10.5
+    "temperature_cellule": 53.6,
+    "rendement_absolu_pct": 17.7,
+    "perte_pct": 11.5
   },
   {
     "ville": "Niamey",
-    "temperature_cellule": 54.4,
-    "rendement_absolu_pct": 17.6,
-    "perte_pct": 11.8
+    "temperature_cellule": 53.1,
+    "rendement_absolu_pct": 17.8,
+    "perte_pct": 11.2
   },
   {
     "ville": "Bamako",
-    "temperature_cellule": 50.1,
-    "rendement_absolu_pct": 18.0,
-    "perte_pct": 10.1
+    "temperature_cellule": 53.2,
+    "rendement_absolu_pct": 17.7,
+    "perte_pct": 11.3
   },
   {
     "ville": "N'Djamena",
-    "temperature_cellule": 52.2,
-    "rendement_absolu_pct": 17.8,
-    "perte_pct": 10.9
+    "temperature_cellule": 50.4,
+    "rendement_absolu_pct": 18.0,
+    "perte_pct": 10.2
   }
 ]
