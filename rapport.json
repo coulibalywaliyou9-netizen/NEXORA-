@@ -2,9 +2,9 @@
   "ville": "Ouagadougou",
   "latitude": 12.37,
   "longitude": -1.52,
-  "temperature_air": 27.1,
-  "temperature_cellule": 47.3,
-  "rendement_relatif_pct": 91.1,
+  "temperature_air": 27.9,
+  "temperature_cellule": 48.1,
+  "rendement_relatif_pct": 90.8,
   "rendement_absolu_pct": 18.2,
-  "perte_pct": 8.9
+  "perte_pct": 9.2
 }
